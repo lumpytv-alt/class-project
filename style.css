@@ -1,0 +1,50 @@
+
+/* Style the entire webpage */
+body {
+    background-color: #eaf2f8;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header styling */
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+/* Section styling */
+section {
+    background-color: dark blue;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Heading colors */
+h2 {
+    color: #243b55;
+}
+
+/* Link styling */
+a {
+    color: #0077cc;
+}
+
+/* Image styling */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    color: #555555;
+    padding: 15px;
+}
